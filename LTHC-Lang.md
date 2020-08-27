@@ -19,3 +19,12 @@ _Printl_
 
 ![Printl instruction in code](https://github.com/LTHCTheMaster/LTHC-Lang/blob/LTHCLang_V7/Images/printl.PNG)
 ![Printl instruction result](https://github.com/LTHCTheMaster/LTHC-Lang/blob/LTHCLang_V7/Images/printl_result.PNG)
+
+
+### "var" and "printvar"
+Var is used to create Real number type variables.
+Printvar is used for output the value of a specified Real number type variables
+
+
+![Var and Printvar instruction in code](https://github.com/LTHCTheMaster/LTHC-Lang/blob/LTHCLang_V7/Images/var_%26p.PNG)
+![Result of programm](https://github.com/LTHCTheMaster/LTHC-Lang/blob/LTHCLang_V7/Images/var_%26p_result.PNG)
